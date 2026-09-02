@@ -1,6 +1,6 @@
-# 記帳程式網站
+# 先見帳網站
 
-「記帳程式」的 GitHub Pages 靜態網站，包含首頁、隱私權聲明與 Google AdMob 使用的 `app-ads.txt`。
+「先見帳」的 GitHub Pages 靜態網站，包含首頁、隱私權聲明與 Google AdMob 使用的 `app-ads.txt`。
 
 ## GitHub Pages 設定
 
