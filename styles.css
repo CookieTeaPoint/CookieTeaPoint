@@ -478,6 +478,11 @@ a { color: inherit; }
   box-shadow: 0 13px 30px rgba(46, 36, 65, 0.1);
 }
 
+.feature-section > .feature-shot {
+  width: min(100%, 420px);
+  justify-self: center;
+}
+
 .feature-shot img {
   width: 100%;
   height: auto;
@@ -556,7 +561,7 @@ a { color: inherit; }
   .feature-lead { font-size: 1rem; }
   .feature-copy li { font-size: 1rem; }
   .feature-shots-two, .feature-shots-three { grid-template-columns: 1fr; gap: 14px; }
-  .feature-shot { border-radius: 19px; }
+  .feature-shot { width: min(92%, 320px); margin-inline: auto; border-radius: 19px; }
   .feature-shot figcaption { min-height: 52px; padding: 14px; font-size: 0.88rem; }
   .back-to-top { right: 12px; bottom: 12px; padding: 12px 14px; }
   .back-to-top span { display: none; }
