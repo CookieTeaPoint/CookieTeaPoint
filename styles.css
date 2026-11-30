@@ -489,6 +489,11 @@ a { color: inherit; }
   backdrop-filter: blur(10px);
 }
 
+/* Leave room for the sticky feature menu when its links wrap to two rows. */
+@media (min-width: 821px) and (max-width: 1023px) {
+  .feature-section { scroll-margin-top: 210px; }
+}
+
 @media (max-width: 820px) {
   .construction { grid-template-columns: 1fr; padding-top: 76px; }
   .feature-jump { position: static; }
