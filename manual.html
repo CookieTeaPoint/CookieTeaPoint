@@ -4,17 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#123f32">
-  <meta name="description" content="先見帳功能說明：快速了解分類、信用卡、記帳、未繳款、固定扣款、進階功能與備份還原。">
+  <meta name="description" content="先見帳功能說明：快速了解分類、信用卡、記帳、桌面小工具、未繳款、固定扣款、進階功能與備份還原。">
   <link rel="canonical" href="https://cookieteapoint.github.io/CookieTeaPoint/manual.html">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://cookieteapoint.github.io/CookieTeaPoint/manual.html">
   <meta property="og:title" content="功能說明｜先見帳">
-  <meta property="og:description" content="用八個主題快速掌握先見帳的日常記帳與花費預估功能。">
+  <meta property="og:description" content="用九個主題快速掌握先見帳的日常記帳與花費預估功能。">
   <meta property="og:image" content="https://cookieteapoint.github.io/CookieTeaPoint/assets/og.png">
   <meta property="og:image:alt" content="先見帳，記下今天，也預見明天的花費">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="功能說明｜先見帳">
-  <meta name="twitter:description" content="用八個主題快速掌握先見帳的日常記帳與花費預估功能。">
+  <meta name="twitter:description" content="用九個主題快速掌握先見帳的日常記帳與花費預估功能。">
   <meta name="twitter:image" content="https://cookieteapoint.github.io/CookieTeaPoint/assets/og.png">
   <title>功能說明｜先見帳</title>
   <link rel="icon" href="assets/app-icon.png" type="image/png">
@@ -48,10 +48,11 @@
         <a href="#categories"><span>02</span>分類</a>
         <a href="#cards"><span>03</span>信用卡</a>
         <a href="#records"><span>04</span>記帳</a>
-        <a href="#unpaid"><span>05</span>未繳款清單</a>
-        <a href="#recurring"><span>06</span>固定扣款</a>
-        <a href="#unlock"><span>07</span>廣告解鎖</a>
-        <a href="#backup"><span>08</span>備份還原</a>
+        <a href="#widgets"><span>05</span>桌面小工具</a>
+        <a href="#unpaid"><span>06</span>未繳款清單</a>
+        <a href="#recurring"><span>07</span>固定扣款</a>
+        <a href="#unlock"><span>08</span>廣告解鎖</a>
+        <a href="#backup"><span>09</span>備份還原</a>
       </div>
     </nav>
 
@@ -140,9 +141,39 @@
         </div>
       </section>
 
-      <section class="feature-section" id="unpaid">
+      <section class="feature-section" id="widgets">
         <div class="feature-copy">
           <p class="feature-number">05</p>
+          <h2>桌面小工具</h2>
+          <p class="feature-lead">今日支出就在桌面，現金與信用卡都能免廣告快速記帳。</p>
+          <ol class="widget-steps">
+            <li><strong>加入桌面：</strong>長按桌面空白處，開啟「小工具／Widgets」，找到「先見帳」的「先見帳・快速記帳」，拖放或新增到桌面。</li>
+            <li><strong>選擇付款方式：</strong>點「現金」或「信用卡」，直接開啟今天的新增帳目。選擇分類、細項並輸入金額；信用卡須先完成卡片設定，也支援分期與國外交易手續費。</li>
+            <li><strong>儲存後回桌面：</strong>按「記帳」，儲存成功並更新小工具金額後會自動返回桌面。欄位未填完整或儲存失敗時，會留在畫面供修正。</li>
+          </ol>
+        </div>
+        <div class="widget-guide">
+          <figure class="widget-preview">
+            <div class="widget-demo" role="img" aria-label="小工具示意：今日支出 320 元，提供現金與信用卡入口">
+              <div class="widget-demo-total"><span>11/30 支出</span><strong>$320</strong></div>
+              <span class="widget-demo-action"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="12" cy="12" r="3"/></svg>現金</span>
+              <span class="widget-demo-action widget-demo-credit"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg>信用卡</span>
+            </div>
+            <figcaption>小工具外觀示意。預設約 3 × 1 格，可橫向調整寬度，實際尺寸依手機與桌面啟動器而異。</figcaption>
+          </figure>
+          <div class="widget-details">
+            <h3>今日支出怎麼算？</h3>
+            <p>與記帳首頁相同，依帳目日期加總今天的現金支出、信用卡本期金額及國外交易手續費，排除收入。分期不會一次計入整筆消費總額。</p>
+            <p>帳目變更後會更新金額；跨日或省電模式下若尚未更新，可點左側日期／金額手動重新整理。桌面僅顯示支出金額，不顯示帳目明細。</p>
+            <h3>快速記帳不被打斷</h3>
+            <p>從小工具進入的快速記帳流程不顯示廣告。切換其他功能後，依該功能原有規則使用。從 App 內一般新增帳目，儲存後仍會留在 App。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-section" id="unpaid">
+        <div class="feature-copy">
+          <p class="feature-number">06</p>
           <h2>未繳款清單</h2>
           <p class="feature-lead">在「資金預覽」中掌握現金餘額與即將到期的信用卡款項。</p>
           <ul>
@@ -159,7 +190,7 @@
 
       <section class="feature-section" id="recurring">
         <div class="feature-copy">
-          <p class="feature-number">06</p>
+          <p class="feature-number">07</p>
           <h2>固定扣款</h2>
           <p class="feature-lead">將房租、保費或定期投資建立成固定扣款，減少重複輸入。</p>
           <ul>
@@ -176,7 +207,7 @@
 
       <section class="feature-section feature-section-report" id="unlock">
         <div class="feature-copy">
-          <p class="feature-number">07</p>
+          <p class="feature-number">08</p>
           <h2>廣告解鎖進階功能</h2>
           <p class="feature-lead">完整觀看一則獎勵式廣告，即可同時解鎖兩項進階功能 7 天。</p>
           <ul>
@@ -184,6 +215,7 @@
             <li><strong>歷史資料維護：</strong>依日期與關鍵字搜尋過去帳目，並可修改或刪除。</li>
             <li><strong>Excel 報表：</strong>查詢結果可以匯出 Excel 報表，方便傳輸到電腦做理財規劃。</li>
             <li>7 天使用期限從廣告完成並取得獎勵後開始計算。</li>
+            <li>桌面小工具的快速記帳不需觀看廣告；此處的解鎖規則適用於上述進階功能。</li>
           </ul>
         </div>
         <div class="feature-shots feature-shots-report">
@@ -210,7 +242,7 @@
 
       <section class="feature-section" id="backup">
         <div class="feature-copy">
-          <p class="feature-number">08</p>
+          <p class="feature-number">09</p>
           <h2>備份還原</h2>
           <p class="feature-lead">自行匯出完整資料庫，也能把備份移到另一支手機還原。</p>
           <ul>
